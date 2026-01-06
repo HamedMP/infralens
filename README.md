@@ -1,8 +1,14 @@
 # Infralens
 
+[![PyPI version](https://img.shields.io/pypi/v/infralens)](https://pypi.org/project/infralens/)
+[![Python 3.12+](https://img.shields.io/badge/python-3.12+-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![GitHub stars](https://img.shields.io/github/stars/finnaai/infralens)](https://github.com/finnaai/infralens/stargazers)
+[![GitHub last commit](https://img.shields.io/github/last-commit/finnaai/infralens)](https://github.com/finnaai/infralens/commits/main)
+
 Terminal dashboard for cloud infrastructure - domains, hosting, and AI spend across multiple providers.
 
-![Terminal UI showing cloud inventory dashboard](https://github.com/user-attachments/assets/placeholder.png)
+![Infralens - Terminal dashboard for cloud infrastructure](assets/opengraph.png)
 
 ## Installation
 
@@ -173,6 +179,10 @@ Run `infralens setup` anytime to reconfigure providers.
 - [ ] Alerts via webhook/email for expiring domains
 - [ ] Cost forecasting and budgets
 - [ ] Team sharing via encrypted config
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=finnaai/infralens&type=Date)](https://star-history.com/#finnaai/infralens&Date)
 
 ## License
 
