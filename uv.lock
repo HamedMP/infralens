@@ -13,6 +13,9 @@ dependencies = [
 [package.metadata]
 requires-dist = [{ name = "textual", specifier = ">=0.47.0" }]
 
+[package.metadata.requires-dev]
+dev = []
+
 [[package]]
 name = "linkify-it-py"
 version = "2.0.3"

@@ -149,10 +149,13 @@ def save_env(values: dict[str, str]) -> None:
     # Merge with new values
     existing.update(values)
 
-    # Write back
+    # Write back with restrictive permissions (owner read/write only)
     with open(ENV_FILE, "w") as f:
         for key, value in sorted(existing.items()):
             f.write(f"{key}={value}\n")
+
+    # Set file permissions to 600 (owner only)
+    ENV_FILE.chmod(0o600)
 
 
 def get_configured_providers() -> dict[str, bool]:
