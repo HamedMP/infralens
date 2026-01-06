@@ -206,10 +206,11 @@ class InfralensApp(App):
 
     TITLE = "Cloud Inventory"
 
-    def __init__(self) -> None:
+    def __init__(self, first_run: bool = False) -> None:
         super().__init__()
         self._panel_active = False
         self._tab_order = ["dashboard", "domains", "dns", "hosting", "spend"]
+        self._first_run = first_run
 
     def compose(self) -> ComposeResult:
         yield Header()
@@ -355,8 +356,13 @@ class InfralensApp(App):
             w_table.add_row(w.provider, w.name)
         yield w_table
 
+    def on_mount(self) -> None:
+        if self._first_run:
+            self.notify("Fetching data from providers...")
+            self.run_worker(self._do_refresh, exclusive=True, thread=True)
+
     def action_refresh(self) -> None:
-        self.notify("Refreshing data in background...")
+        self.notify("Refreshing data...")
         self.run_worker(self._do_refresh, exclusive=True, thread=True)
 
     def _do_refresh(self) -> None:

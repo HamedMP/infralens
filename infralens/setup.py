@@ -295,6 +295,10 @@ class ProviderSetupScreen(Screen):
         else:
             yield Label("Press Next when CLI is installed", classes="skip-hint", id="skip-hint")
 
+    def on_input_submitted(self, event: Input.Submitted) -> None:
+        self._save_current()
+        self._next_provider()
+
     def on_button_pressed(self, event: Button.Pressed) -> None:
         if event.button.id == "next":
             self._save_current()
@@ -501,5 +505,5 @@ class SetupApp(App):
     def on_exit(self, result=None) -> None:
         if result == "launch":
             from infralens.app import InfralensApp
-            app = InfralensApp()
+            app = InfralensApp(first_run=True)
             app.run()
