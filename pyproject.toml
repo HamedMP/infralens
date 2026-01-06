@@ -4,6 +4,7 @@ version = "0.1.0"
 description = "Terminal dashboard for cloud infrastructure - domains, hosting, and AI spend"
 readme = "README.md"
 license = "MIT"
+authors = [ { name = "Hamed Mohammadpour" }]
 requires-python = ">=3.12"
 keywords = ["cli", "tui", "cloud", "infrastructure", "dashboard", "domains", "devops"]
 classifiers = [

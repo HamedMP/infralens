@@ -38,6 +38,8 @@ infralens
 
 ## Keyboard Navigation
 
+### Dashboard
+
 | Key     | Action              |
 | ------- | ------------------- |
 | `1-5`   | Jump to screen      |
@@ -46,6 +48,15 @@ infralens
 | `Esc`   | Exit panel focus    |
 | `r`     | Refresh data        |
 | `q`     | Quit                |
+
+### Setup Wizard
+
+| Key        | Action          |
+| ---------- | --------------- |
+| `Up/Down`  | Navigate fields |
+| `Tab`      | Next field      |
+| `Enter`    | Continue        |
+| `Esc`      | Back            |
 
 ## Providers
 

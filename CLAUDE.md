@@ -56,9 +56,30 @@ Data cache: `~/.infralens/data/` (or local `data/` in dev)
 - Fetch module uses stdlib only (no deps beyond textual)
 - JSON files are cache, not source of truth
 
+## Development
+
+```bash
+# Install dependencies
+uv sync
+
+# Run locally
+uv run infralens
+uv run infralens setup
+uv run infralens fetch
+
+# Test changes to setup wizard
+uv run infralens setup
+```
+
 ## Publishing
 
 ```bash
 uv build
 uv publish
 ```
+
+## Contributing
+
+- Keep fetch module stdlib-only (no external deps)
+- Use coral theme colors: `#a65d40` (primary), `#cc7755` (accent)
+- All focus states need `border: tall transparent` when unfocused to prevent size shifts

@@ -1,8 +1,6 @@
 """Infralens - Infrastructure monitoring dashboard."""
 
-import subprocess
 from datetime import datetime
-from pathlib import Path
 
 from textual.app import App, ComposeResult
 from textual.binding import Binding
@@ -28,9 +26,6 @@ from infralens.data import (
     load_domains,
     load_hosting,
 )
-from infralens.config import get_config_dir, load_env
-
-SCRIPT_DIR = Path(__file__).parent.parent
 
 
 class SummaryCard(Static):
@@ -362,16 +357,12 @@ class InfralensApp(App):
 
     def action_refresh(self) -> None:
         self.notify("Refreshing data in background...")
-        self.run_worker(self._do_refresh, exclusive=True)
+        self.run_worker(self._do_refresh, exclusive=True, thread=True)
 
     def _do_refresh(self) -> None:
         try:
-            subprocess.run(
-                ["uv", "run", "fetch-all.py"],
-                cwd=SCRIPT_DIR,
-                capture_output=True,
-                timeout=300,
-            )
+            from infralens.fetch import fetch_all
+            fetch_all()
             self.call_from_thread(self._on_refresh_done)
         except Exception as e:
             self.call_from_thread(lambda: self.notify(f"Refresh failed: {e}", severity="error"))

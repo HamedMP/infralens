@@ -2,7 +2,7 @@
 
 import sys
 
-from infralens.config import get_configured_providers, load_env, ENV_FILE
+from infralens.config import load_env, ENV_FILE, CONFIG_DIR
 
 
 def main():
@@ -16,10 +16,8 @@ def main():
     elif args and args[0] == "fetch":
         run_fetch()
     else:
-        # Check if any providers are configured
-        configured = get_configured_providers()
-        if not any(configured.values()) and not ENV_FILE.exists():
-            # First run - launch setup wizard
+        # First run - if no config directory exists, launch setup wizard
+        if not CONFIG_DIR.exists() or not ENV_FILE.exists():
             run_setup()
         else:
             # Launch TUI
