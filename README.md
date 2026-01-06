@@ -3,8 +3,8 @@
 [![PyPI version](https://img.shields.io/pypi/v/infralens)](https://pypi.org/project/infralens/)
 [![Python 3.12+](https://img.shields.io/badge/python-3.12+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![GitHub stars](https://img.shields.io/github/stars/finnaai/infralens)](https://github.com/finnaai/infralens/stargazers)
-[![GitHub last commit](https://img.shields.io/github/last-commit/finnaai/infralens)](https://github.com/finnaai/infralens/commits/main)
+[![GitHub stars](https://img.shields.io/github/stars/HamedMP/infralens)](https://github.com/HamedMP/infralens/stargazers)
+[![GitHub last commit](https://img.shields.io/github/last-commit/HamedMP/infralens)](https://github.com/HamedMP/infralens/commits/main)
 
 Terminal dashboard for cloud infrastructure - domains, hosting, and AI spend across multiple providers.
 
@@ -182,7 +182,7 @@ Run `infralens setup` anytime to reconfigure providers.
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=finnaai/infralens&type=Date)](https://star-history.com/#finnaai/infralens&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=HamedMP/infralens&type=Date)](https://star-history.com/#HamedMP/infralens&Date)
 
 ## License
 
